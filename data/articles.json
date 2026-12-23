@@ -108,6 +108,24 @@
     "수집일": "2026-12-23"
   },
   {
+    "섹션": "해외",
+    "제목": "영상의학과 전문의, '바이브 코딩'으로 프로그래밍 경험 없이 AI 도구 시제품 만든다…모자이크 클리니컬 테크놀로지스 위긴스 \"신속 프로토타이핑용, 임상 적용은 별도 검증 필요\"",
+    "기관매체": "Radiology Business",
+    "관련기관": "Mosaic Clinical Technologies, Radiology Partners, RSNA",
+    "활용분야": "영상의학 워크플로 개선, AI 도구 프로토타이핑",
+    "구분": "트렌드",
+    "날짜": "2026-12-22",
+    "링크": "https://radiologybusiness.com/topics/artificial-intelligence/vibe-coding-offers-radiologists-faster-way-prototype-ai-tools-without-programming-experience",
+    "이미지": "https://radiologybusiness.com/sites/default/files/styles/facebook/public/2026-12/walter_wiggins_explains_vibe_coding_for_rapid_prototyping_ai_tools_in_radiology.jpg?h=9c81759b&itok=qLfwDcKX",
+    "기사요약": "Radiology Partners 계열사 Mosaic Clinical Technologies의 임상 AI 책임자 월터 위긴스 박사가 RSNA 2026에서 자연어 지시로 AI가 코드를 생성하게 하는 '바이브 코딩'을 소개했다. 영상의학과 의사가 전통적인 프로그래밍 경험 없이도 워크플로 개선 아이디어를 작동하는 소프트웨어 시제품으로 만들 수 있다는 것이다. 다만 그는 바이브 코딩이 신속한 프로토타이핑에 적합할 뿐이며, 실제 환자 데이터를 다루는 운영 환경용 소프트웨어에는 전문 소프트웨어 엔지니어링, 임상 검증, IT 보안 테스트와 환자정보 보호장치가 필요하다고 강조했다. 의사가 환자 데이터 없이 시제품을 만들어 병원 IT·개발팀에 제시하면 현장 문제를 아는 임상의와 개발 조직 사이의 간극을 줄일 수 있다고 설명했다.",
+    "세부분석": {
+      "관련 기업/기관": "Mosaic Clinical Technologies(Radiology Partners 계열), RSNA 2026",
+      "기술/제품": "자연어 프롬프트 기반 AI 코드 생성(바이브 코딩)을 이용한 영상의학 워크플로 도구 시제품 개발",
+      "핵심 수치": ""
+    },
+    "수집일": "2026-12-24"
+  },
+  {
     "섹션": "국내",
     "제목": "GC메디아이 EMR 내재형 '의사랑 AI', 출시 3개월여 만에 가입 의료기관 2000곳 돌파…음성인식 진료기록 작성·급여기준 검색 지원",
     "기관매체": "메디파나뉴스",
